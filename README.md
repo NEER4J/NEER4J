@@ -1,7 +1,7 @@
 <h1 align="center">Neeraj Kumar Sharma</h1>
 
 <p align="center">
-  <strong>Technical Product Manager · AI and B2B SaaS · 0 to 1 Products</strong>
+  <strong>Technical Product Manager · Founder of Docsiv</strong>
 </p>
 
 <p align="center">
